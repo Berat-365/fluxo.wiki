@@ -31,3 +31,9 @@ Fluxo, kullanıcıların tarayıcı deneyimini kişiselleştirmesi için kapsaml
 <img width="169" height="288" alt="image" src="https://github.com/user-attachments/assets/3bb2608b-404a-4a67-9130-120114c9c0b7" />
 
 Birden fazla arama motorunu aynı anda arama yapması için çağırır (Popup izni gerekir)
+
+# Klasörler
+
+<img width="319" height="208" alt="image" src="https://github.com/user-attachments/assets/4bd20753-b5aa-4655-9ffd-8f15643680a9" />
+
+klasörler favorileri gruplandırmanıza yardımcı olur, her klasör maksimum 5 tane favori taşır
