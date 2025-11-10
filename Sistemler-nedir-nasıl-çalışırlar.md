@@ -12,3 +12,16 @@ Fluxo, kullanıcıların tarayıcı deneyimini kişiselleştirmesi için kapsaml
 - **Zaman Biçimi:** Saat gösterimini 12 veya 24 saat olarak ayarlayabilirsiniz.  
 - **Bekleme Ekranı:** Fluxo açılırken bekleme ekranını gösterip göstermemeyi seçebilirsiniz.  
 - **Bekleme Süresi (dakika):** Bekleme ekranının süresini dakikalar ile ayarlayabilirsiniz (varsayılan 2 dk, maksimum 60 dk). 
+
+<img width="280" height="452" alt="image" src="https://github.com/user-attachments/assets/e77e6967-cb76-40dc-b22f-f0680755e51d" />
+
+# Fluxo Yapay Zeka Ayarları
+
+- **AI sağlayıcı:** Fluxo AI arama işlevinin hangi modeli seçeceğini seçebilirsiniz
+- **Kişisel AI sağlayıcı:** Fluxo AI arama işlevinin hangi modeli seçeceğini (kendi URL'niz ile) girebilirsiniz
+
+# Fluxo Güvenliği ve gizliliği
+
+- **Güvenli Arama:** Fluxo arama motorlarına safe search talimatı gönderir 
+- **Arama Geçmişini Devre Dışı Bırak:** Fluxo içindeki geçmiş kaydını kapatır
+- **Özel Mod:** Arama geçmişini kapatır ve güvenli aramayı zorlar
